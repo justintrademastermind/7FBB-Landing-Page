@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stuck at 7 Figures? | Trade Mastermind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tmGold: '#ebb623',
+                        tmBlack: '#050505',
+                        tmDarkGrey: '#1a1a1a',
+                        tmLightGrey: '#F4F4F4'
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        header: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Roboto', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: -0.5px; }
+        
+        /* PREMIUM GOLD GRADIENT */
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, #b88a18 0%, #ebb623 40%, #ffd700 70%, #b88a18 100%);
+            background-size: 200% auto;
+            animation: shine 6s linear infinite;
+        }
+        
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #b88a18 0%, #ebb623 50%, #fcd64e 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .btn-trade {
+            background: linear-gradient(90deg, #b88a18 0%, #ebb623 50%, #fcd64e 100%);
+            color: black;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.2s ease;
+            clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+        }
+        
+        .btn-trade:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(235, 182, 35, 0.2);
+        }
+
+        .check-list li { position: relative; padding-left: 2rem; margin-bottom: 1rem; font-weight: 700; }
+        
+        html { scroll-behavior: smooth; }
+
+        @keyframes shine {
+            to {
+                background-position: 200% center;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+
+    <!-- URGENCY TOP BAR -->
+    <div class="bg-black text-white py-3 px-4 border-b-4 border-tmGold">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="font-header font-black text-xl tracking-tighter">TRADE <span class="text-gold-gradient">MASTERMIND</span></div>
+            <div class="hidden md:block text-xs font-bold text-white tracking-widest uppercase">
+                <span class="text-tmGold mr-2">⚠️</span> For Business Owners Scaling Past £1 Million
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION WITH FORM -->
+    <header id="hero" class="bg-tmBlack text-white pt-10 pb-20 relative overflow-hidden">
+        <!-- Abstract Background -->
+        <div class="absolute top-0 right-0 w-3/4 h-full bg-tmDarkGrey opacity-40 skew-x-12 transform translate-x-60 pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- LEFT COLUMN: COPY -->
+            <div class="pt-4">
+                <div class="inline-block border-2 border-tmGold text-tmGold font-bold px-4 py-1 mb-6 text-xs uppercase tracking-widest">
+                    The Blueprint For 8-Figure Growth
+                </div>
+                
+                <!-- NEW HEADLINE -->
+                <h1 class="text-5xl md:text-7xl font-black mb-4 leading-[0.9]">
+                    ARE YOU STUCK AT<br>
+                    <span class="text-gold-gradient">7 FIGURES?</span>
+                </h1>
+
+                <!-- NEW SUBTITLE CTA -->
+                <h2 class="text-xl md:text-2xl text-white font-bold mb-8 uppercase tracking-wide">
+                    DOWNLOAD OUR BUSINESS PACK FOR FREE NOW
+                </h2>
+
+                <p class="text-lg text-gray-300 mb-8 font-medium border-l-8 border-tmGold pl-6 leading-relaxed">
+                    Generating revenue is easy. Building a scalable, investable asset is hard. 
+                    <br><br>
+                    Whether you are at <strong>£750K</strong> or <strong>£5 Million</strong>, this is the strategic framework to transition from "Business Operator" to "Market Leader."
+                </p>
+                
+                <!-- BENEFITS -->
+                <ul class="space-y-4 mb-8 text-sm text-white font-bold tracking-wide uppercase">
+                    <li class="flex items-center"><span class="text-tmGold text-2xl mr-3">➤</span> Optimize EBITDA For High-Multiple Exit</li>
+                    <li class="flex items-center"><span class="text-tmGold text-2xl mr-3">➤</span> Secure £5M+ In Growth Capital</li>
+                    <li class="flex items-center"><span class="text-tmGold text-2xl mr-3">➤</span> Remove Key-Person Reliance</li>
+                </ul>
+            </div>
+            
+            <!-- RIGHT COLUMN: THE FORM -->
+            <div class="relative w-full max-w-md ml-auto">
+                <div class="bg-white text-gray-900 p-6 md:p-8 rounded shadow-2xl border-t-8 border-tmGold relative">
+                    
+                    <!-- RED VALUE BADGE -->
+                    <div class="absolute -top-5 -right-5 bg-red-600 text-white font-bold text-xs px-4 py-2 rounded shadow-lg border-2 border-white transform rotate-2">
+                        VALUE: £997 | FREE ACCESS
+                    </div>
+
+                    <h3 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">GET THE STRATEGY</h3>
+                    <p class="text-center text-gray-600 text-xs font-bold uppercase mb-6 tracking-widest">Join the top 1% of Trade Businesses</p>
+                    
+                    <form class="space-y-3">
+                        <div>
+                            <input type="text" class="w-full bg-gray-100 border-b-2 border-gray-300 p-3 font-bold text-gray-900 placeholder-gray-500 focus:outline-none focus:border-tmGold focus:bg-white transition-all" placeholder="YOUR FULL NAME">
+                        </div>
+                        <div>
+                            <input type="email" class="w-full bg-gray-100 border-b-2 border-gray-300 p-3 font-bold text-gray-900 placeholder-gray-500 focus:outline-none focus:border-tmGold focus:bg-white transition-all" placeholder="YOUR BEST EMAIL">
+                        </div>
+                        <div>
+                            <input type="tel" class="w-full bg-gray-100 border-b-2 border-gray-300 p-3 font-bold text-gray-900 placeholder-gray-500 focus:outline-none focus:border-tmGold focus:bg-white transition-all" placeholder="MOBILE NUMBER">
+                        </div>
+                        <div>
+                            <input type="text" class="w-full bg-gray-100 border-b-2 border-gray-300 p-3 font-bold text-gray-900 placeholder-gray-500 focus:outline-none focus:border-tmGold focus:bg-white transition-all" placeholder="COMPANY NAME">
+                        </div>
+                        <div>
+                            <select class="w-full bg-gray-100 border-b-2 border-gray-300 p-3 font-bold text-gray-900 focus:outline-none focus:border-tmGold focus:bg-white transition-all">
+                                <option>CURRENT REVENUE LEVEL?</option>
+                                <option>£250k - £750k (Looking to Scale)</option>
+                                <option>£750k - £1M (Breaking Through)</option>
+                                <option>£1M - £3M (Systemising)</option>
+                                <option>£3M - £10M (Dominating/Exiting)</option>
+                            </select>
+                        </div>
+
+                        <button type="button" class="w-full btn-trade py-5 text-xl tracking-widest shadow-xl mt-4">
+                            GET IT FOR FREE
+                        </button>
+                    </form>
+                    <p class="text-[10px] text-center text-gray-400 mt-4 uppercase font-bold">
+                        100% Secure. Confidential. No Spam.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- AUTHORITY STRIP -->
+    <div class="bg-gray-100 py-6 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-900 font-bold text-xs uppercase tracking-[0.3em] mb-4">You've Seen Us Dominating In</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-100 font-header font-black text-2xl text-gray-300">
+                <span class="hover:text-tmGold transition-colors cursor-default">FORBES</span>
+                <span class="hover:text-tmGold transition-colors cursor-default">BBC</span>
+                <span class="hover:text-tmGold transition-colors cursor-default">THE SUN</span>
+                <span class="hover:text-tmGold transition-colors cursor-default">TELEGRAPH</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- THE PROBLEM - AGITATED FOR HIGH EARNERS -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-6xl font-black text-tmBlack mb-4">REVENUE IS VANITY. <br><span class="text-gold-gradient">PROFIT IS SANITY.</span></h2>
+                <p class="text-xl font-medium text-gray-500 max-w-2xl mx-auto">
+                    Many businesses earning £1M+ are still uninvestable. They are "Golden Handcuffs" for the owner.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Pain Point 1 -->
+                <div class="bg-gray-50 p-8 border-2 border-gray-100 hover:border-tmGold hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <h3 class="text-2xl font-black mb-3 group-hover:text-tmGold">THE OPERATOR TRAP</h3>
+                    <p class="text-gray-700 font-medium">You are still the biggest rainmaker in your business. If you step away for a month, revenue dips. That is not a business; that is a high-paying job.</p>
+                </div>
+                <!-- Pain Point 2 -->
+                <div class="bg-gray-50 p-8 border-2 border-gray-100 hover:border-tmGold hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <h3 class="text-2xl font-black mb-3 group-hover:text-tmGold">CAPITAL INEFFICIENCY</h3>
+                    <p class="text-gray-700 font-medium">You are funding growth from your own cash flow, which is too slow. You need access to O.P.M (Other People's Money) to acquire competitors.</p>
+                </div>
+                <!-- Pain Point 3 -->
+                <div class="bg-gray-50 p-8 border-2 border-gray-100 hover:border-tmGold hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <h3 class="text-2xl font-black mb-3 group-hover:text-tmGold">VALUATION GAPS</h3>
+                    <p class="text-gray-700 font-medium">You are running high revenue but low EBITDA margins. Investors buy systems and margin, not just turnover. We fix your P&L structure.</p>
+                </div>
+                <!-- Pain Point 4 -->
+                <div class="bg-gray-50 p-8 border-2 border-gray-100 hover:border-tmGold hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 group">
+                    <h3 class="text-2xl font-black mb-3 group-hover:text-tmGold">NO 3-YEAR VISION</h3>
+                    <p class="text-gray-700 font-medium">You are executing weekly, but you lack a governance board ensuring you hit your £30M target. You need an architectural blueprint.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE SOLUTION - STRUCTURE & PRESTIGE -->
+    <section class="py-24 px-6 bg-tmBlack text-white relative overflow-hidden">
+        <!-- Shine effect background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-tmBlack via-tmDarkGrey to-black"></div>
+        
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <!-- Text Content -->
+                <div>
+                    <h4 class="text-tmGold font-bold tracking-[0.2em] mb-2 uppercase">The Governance Tool</h4>
+                    <h2 class="text-4xl md:text-5xl font-black mb-6 leading-none">THE ARCHITECTURE <br>OF AN <span class="text-gold-gradient">EMPIRE</span></h2>
+                    <p class="text-lg text-gray-300 mb-8 font-medium">
+                        You can't build a skyscraper with a garden shed blueprint. 
+                        <br><br>
+                        This isn't just a PDF. This is the **Boardroom Qualifier**. It is the exact framework we use to take businesses from "Successful" to "Dominant Market Leaders."
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="flex-shrink-0 h-12 w-12 rounded bg-gold-gradient flex items-center justify-center font-black text-black text-xl">01</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-xl text-white">THE 3-YEAR DOMINATION PLAN</h4>
+                                <p class="text-gray-400 text-sm mt-1">Map your evolution from Operator to Ecosystem Owner. Define your exit number.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0 h-12 w-12 rounded bg-gold-gradient flex items-center justify-center font-black text-black text-xl">02</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-xl text-white">FUNDING WAR CHEST</h4>
+                                <p class="text-gray-400 text-sm mt-1">Unlock £1M - £10M in Debt Funding. Use the banks' money to scale via acquisition.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0 h-12 w-12 rounded bg-gold-gradient flex items-center justify-center font-black text-black text-xl">03</div>
+                            <div class="ml-6">
+                                <h4 class="font-bold text-xl text-white">PROFIT ENGINEERING</h4>
+                                <p class="text-gray-400 text-sm mt-1">Structure your P&L to show 35% EBITDA. Make your business an irresistible asset.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Callout Box -->
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gold-gradient blur-2xl opacity-20 transform rotate-6"></div>
+                    <div class="border-4 border-tmGold bg-black p-10 relative shadow-2xl">
+                        <h3 class="text-3xl font-black mb-6 text-white uppercase text-center">THIS IS YOUR <br><span class="text-tmGold">WAKE UP CALL</span></h3>
+                        <p class="text-gray-300 text-center mb-8 font-medium">
+                            Step 1 is the Strategy.<br>
+                            Step 2 is The Boardroom (Execution).<br>
+                            <br>
+                            You cannot enter the Boardroom until you prove you are serious.
+                        </p>
+                        <a href="#hero" class="block w-full btn-trade py-5 text-center text-xl tracking-widest">GET THE BLUEPRINT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-20 px-6 bg-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black text-tmBlack mb-6">NO MORE EXCUSES.</h2>
+            <p class="text-xl font-bold text-gray-600 mb-8 max-w-2xl mx-auto">
+                Success is your duty, obligation, and responsibility. The tool to get there is free. The choice is yours.
+            </p>
+            <a href="#hero" class="inline-block btn-trade py-5 px-16 text-xl tracking-widest shadow-2xl transform hover:-translate-y-1">
+                GET IT FOR FREE
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-tmBlack text-white py-12 px-6 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-left">
+                <div class="font-header font-black text-xl tracking-tighter mb-2">TRADE <span class="text-gold-gradient">MASTERMIND</span></div>
+                <p class="text-xs text-gray-500 font-bold uppercase tracking-widest">Constructing Empires. Not Jobs.</p>
+            </div>
+            <div class="text-[10px] text-gray-600 font-bold uppercase tracking-widest">
+                &copy; 2025 The Trade Group Ltd. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
